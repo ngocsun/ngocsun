@@ -6,7 +6,7 @@ recent project with candogram as a break through tech ai fellow: [3D Career Map]
 
 interests/hobbies: puzzles, cooking, baking, plants
 
-connect with me on linkedin: <www.linkedin.com/in/ngoc-tran-profile>
+connect with me on linkedin: www.linkedin.com/in/ngoc-tran-profile
 <!--
 **ngocsun/ngocsun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
