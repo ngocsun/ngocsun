@@ -5,6 +5,7 @@ i'm ngoc (she/her), a data science student @ san jose state university! i am int
 recent project with candogram as a break through tech ai fellow: [3D Career Map](https://github.com/Break-Through-Tech/Candogram-1A-3d-career-paths-map-from-job-postings)
 
 interests/hobbies: puzzles, cooking, baking, plants
+
 connect with me on linkedin: <www.linkedin.com/in/ngoc-tran-profile>
 <!--
 **ngocsun/ngocsun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
