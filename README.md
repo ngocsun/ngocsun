@@ -1,4 +1,4 @@
-## hello!
+## hello! 🌱
 
 i'm ngoc (she/her), a data science student @ san jose state university! i am interest in using data to make well-informed decisions and solving meaningful problems.
 
